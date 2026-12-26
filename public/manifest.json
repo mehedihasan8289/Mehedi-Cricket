@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "Pitch Kings Cricket",
+  "short_name": "Pitch Kings",
+  "description": "Fast, tactile 2D cricket game for Android and web.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0f3d22",
+  "background_color": "#0a2314",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

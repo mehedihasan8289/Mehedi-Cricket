@@ -1,0 +1,6 @@
+{
+  "name": "Pitch Kings Cricket",
+  "description": "Fast, tactile 2D cricket game built for Android touchscreens and desktop play with batting, bowling, chasing, and full matches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
